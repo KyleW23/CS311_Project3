@@ -1,0 +1,26 @@
+#searchWrapper {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    transition: transform 0.5s ease;
+}
+
+.searchWrapper {
+    transform: translateY(-250px);
+}
+
+.inputContainer {
+    position: relative;
+    display: inline-block;
+}
+
+#search {
+    width: 15rem;
+    height: 2.5rem;
+    padding: 0 6.5rem 0 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
